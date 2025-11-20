@@ -1,0 +1,22 @@
+body {
+    font-family: sans-serif;
+    padding: 40px;
+    max-width: 600px;
+    margin: auto;
+}
+
+button {
+    padding: 10px 18px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+pre {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
